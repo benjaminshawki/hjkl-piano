@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    color: #fff;
+}
+
+.piano {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin: 0 auto;
+    background-color: #2a2a2a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.key {
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.1s ease;
+}
+
+.key.white {
+    width: 60px;
+    height: 200px;
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 0 0 5px 5px;
+    margin: 0 2px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 20px;
+    color: #000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.key.black {
+    width: 40px;
+    height: 120px;
+    background-color: #000;
+    border-radius: 0 0 3px 3px;
+    position: absolute;
+    margin-left: -20px;
+    z-index: 2;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 10px;
+    color: #fff;
+    font-size: 12px;
+}
+
+.key.black:nth-of-type(2) { left: 50px; }
+.key.black:nth-of-type(4) { left: 114px; }
+.key.black:nth-of-type(7) { left: 242px; }
+.key.black:nth-of-type(9) { left: 306px; }
+.key.black:nth-of-type(11) { left: 370px; }
+
+.key.white:hover {
+    background-color: #f0f0f0;
+}
+
+.key.black:hover {
+    background-color: #333;
+}
+
+.key.active.white {
+    background-color: #ddd;
+    transform: translateY(2px);
+}
+
+.key.active.black {
+    background-color: #555;
+    transform: translateY(2px);
+}
+
+.instructions {
+    margin-top: 30px;
+    font-size: 1.2em;
+    line-height: 1.8;
+}
+
+.instructions strong {
+    color: #4CAF50;
+}
+
+@media (max-width: 768px) {
+    .key.white {
+        width: 40px;
+        height: 150px;
+        font-size: 14px;
+    }
+    
+    .key.black {
+        width: 30px;
+        height: 90px;
+        margin-left: -15px;
+        font-size: 10px;
+    }
+    
+    .key.black:nth-of-type(2) { left: 35px; }
+    .key.black:nth-of-type(4) { left: 79px; }
+    .key.black:nth-of-type(7) { left: 167px; }
+    .key.black:nth-of-type(9) { left: 211px; }
+    .key.black:nth-of-type(11) { left: 255px; }
+    
+    h1 {
+        font-size: 1.8em;
+    }
+}
