@@ -3,56 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HJKL ASDF Piano</title>
+    <title>Keyboard Piano</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
-        <h1>HJKL ASDF Piano</h1>
+        <h1>Keyboard Piano</h1>
         <div class="piano">
-            <div class="key white" data-note="C" data-key="a">
+            <div class="key white" data-note="C4" data-key="a">
                 <span>A</span>
             </div>
-            <div class="key black" data-note="C#" data-key="">
-                <span></span>
+            <div class="key black" data-note="C#4" data-key="q">
+                <span>Q</span>
             </div>
-            <div class="key white" data-note="D" data-key="s">
+            <div class="key white" data-note="D4" data-key="s">
                 <span>S</span>
             </div>
-            <div class="key black" data-note="D#" data-key="">
-                <span></span>
+            <div class="key black" data-note="D#4" data-key="w">
+                <span>W</span>
             </div>
-            <div class="key white" data-note="E" data-key="d">
+            <div class="key white" data-note="E4" data-key="d">
                 <span>D</span>
             </div>
-            <div class="key white" data-note="F" data-key="f">
+            <div class="key white" data-note="F4" data-key="f">
                 <span>F</span>
             </div>
-            <div class="key black" data-note="F#" data-key="">
-                <span></span>
+            <div class="key black" data-note="F#4" data-key="r">
+                <span>R</span>
             </div>
-            <div class="key white" data-note="G" data-key="h">
+            <div class="key white" data-note="G4" data-key="g">
+                <span>G</span>
+            </div>
+            <div class="key black" data-note="G#4" data-key="t">
+                <span>T</span>
+            </div>
+            <div class="key white" data-note="A4" data-key="h">
                 <span>H</span>
             </div>
-            <div class="key black" data-note="G#" data-key="">
-                <span></span>
+            <div class="key black" data-note="A#4" data-key="y">
+                <span>Y</span>
             </div>
-            <div class="key white" data-note="A" data-key="j">
+            <div class="key white" data-note="B4" data-key="j">
                 <span>J</span>
             </div>
-            <div class="key black" data-note="A#" data-key="">
-                <span></span>
-            </div>
-            <div class="key white" data-note="B" data-key="k">
+            <div class="key white" data-note="C5" data-key="k">
                 <span>K</span>
             </div>
-            <div class="key white" data-note="C2" data-key="l">
+            <div class="key black" data-note="C#5" data-key="i">
+                <span>I</span>
+            </div>
+            <div class="key white" data-note="D5" data-key="l">
                 <span>L</span>
+            </div>
+            <div class="key black" data-note="D#5" data-key="o">
+                <span>O</span>
+            </div>
+            <div class="key white" data-note="E5" data-key=";">
+                <span>;</span>
+            </div>
+            <div class="key white" data-note="F5" data-key="'">
+                <span>'</span>
             </div>
         </div>
         <div class="instructions">
-            <p>Use your keyboard to play!</p>
-            <p><strong>White keys:</strong> A S D F H J K L</p>
+            <p>Play piano using your keyboard!</p>
+            <p><strong>White keys:</strong> Home row - A S D F G H J K L ; '</p>
+            <p><strong>Black keys:</strong> Top row - W E T Y U I O</p>
+            <p>For extended range, use Z X C V B N M , . / for the next octave</p>
         </div>
     </div>
     <script src="script.js"></script>

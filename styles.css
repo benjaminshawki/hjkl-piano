@@ -44,42 +44,44 @@ h1 {
 }
 
 .key.white {
-    width: 60px;
-    height: 200px;
+    width: 40px;
+    height: 160px;
     background-color: #fff;
     border: 1px solid #000;
     border-radius: 0 0 5px 5px;
-    margin: 0 2px;
+    margin: 0 1px;
     display: flex;
     align-items: flex-end;
     justify-content: center;
-    padding-bottom: 20px;
+    padding-bottom: 15px;
     color: #000;
     font-weight: bold;
-    font-size: 18px;
+    font-size: 14px;
 }
 
 .key.black {
-    width: 40px;
-    height: 120px;
+    width: 30px;
+    height: 100px;
     background-color: #000;
     border-radius: 0 0 3px 3px;
     position: absolute;
-    margin-left: -20px;
+    margin-left: -15px;
     z-index: 2;
     display: flex;
     align-items: flex-end;
     justify-content: center;
-    padding-bottom: 10px;
+    padding-bottom: 8px;
     color: #fff;
-    font-size: 12px;
+    font-size: 11px;
 }
 
-.key.black:nth-of-type(2) { left: 50px; }
-.key.black:nth-of-type(4) { left: 114px; }
-.key.black:nth-of-type(7) { left: 242px; }
-.key.black:nth-of-type(9) { left: 306px; }
-.key.black:nth-of-type(11) { left: 370px; }
+.key.black:nth-of-type(2) { left: 34px; }
+.key.black:nth-of-type(4) { left: 76px; }
+.key.black:nth-of-type(7) { left: 160px; }
+.key.black:nth-of-type(9) { left: 202px; }
+.key.black:nth-of-type(11) { left: 244px; }
+.key.black:nth-of-type(14) { left: 328px; }
+.key.black:nth-of-type(16) { left: 370px; }
 
 .key.white:hover {
     background-color: #f0f0f0;
@@ -110,26 +112,29 @@ h1 {
 }
 
 @media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
     .key.white {
-        width: 40px;
-        height: 150px;
-        font-size: 14px;
+        width: 30px;
+        height: 120px;
+        font-size: 12px;
+        padding-bottom: 10px;
     }
     
     .key.black {
-        width: 30px;
-        height: 90px;
-        margin-left: -15px;
-        font-size: 10px;
+        width: 20px;
+        height: 80px;
+        margin-left: -10px;
+        font-size: 9px;
     }
-    
-    .key.black:nth-of-type(2) { left: 35px; }
-    .key.black:nth-of-type(4) { left: 79px; }
-    .key.black:nth-of-type(7) { left: 167px; }
-    .key.black:nth-of-type(9) { left: 211px; }
-    .key.black:nth-of-type(11) { left: 255px; }
     
     h1 {
         font-size: 1.8em;
+    }
+    
+    .instructions {
+        font-size: 1em;
     }
 }
